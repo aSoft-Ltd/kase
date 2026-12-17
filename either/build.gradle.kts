@@ -22,10 +22,10 @@ kotlin {
             api(kotlinx.serialization.core)
         }
 
-        commonMain.dependencies {
+        commonTest.dependencies {
             implementation(kotlin("test"))
             implementation(libs.kommander.core)
-            api(kotlinx.serialization.json)
+            implementation(kotlinx.serialization.json)
         }
 
         if(Targeting.JVM) jvmTest.dependencies {
